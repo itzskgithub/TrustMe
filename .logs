@@ -1,0 +1,2 @@
+# UTC date format for autolog.sh
+%Y-%m-%d %H:%M UTC
