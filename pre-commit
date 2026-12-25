@@ -1,0 +1,5 @@
+#!/bin/sh
+if ! git diff --cached --no-color -U0 -- logs.md | grep -Eq '^\+- [[:space:]]*[^[:space:]]'; then
+  echo 'Missing log entry. Run sh autolog.sh "Short summary" and retry the commit.' >&2
+  exit 1
+fi

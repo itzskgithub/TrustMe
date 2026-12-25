@@ -1,0 +1,46 @@
+# Project progress
+
+Proposed work only. Move deferred items out of the release checklist. Tick each parent once its subtasks are complete.
+
+- [ ] Scope
+  - [ ] Choose initial categories
+  - [ ] Define the first customer journey
+  - [ ] List deferred features
+- [ ] Technology
+  - [ ] [Agree on the stack](https://github.com/itzskgithub/TrustMe/issues/1)
+  - [ ] Record the decision in README
+- [ ] Profiles and access
+  - [ ] Identify roles
+  - [ ] Mark public and private fields
+  - [ ] List permissions by role
+- [ ] Design
+  - [ ] Choose landing page content and style
+  - [ ] Sketch mobile and desktop layouts
+  - [ ] Review the wireframes
+- [ ] Data and workflows
+  - [ ] Map deal states and cancellations
+  - [ ] Draft entities and relationships
+  - [ ] Review schema constraints
+  - [ ] Outline API requests and responses
+- [ ] Setup
+  - [ ] Document local setup
+  - [ ] Connect the application to the database
+  - [ ] Run a smoke test
+- [ ] Accounts and trust
+  - [ ] Build sign-in and profiles
+  - [ ] Review broker verification rules
+  - [ ] Test access restrictions
+- [ ] Marketplace
+  - [ ] Build the landing page
+  - [ ] Add listings and customer requests
+  - [ ] Test search and filters
+- [ ] Offers and deals
+  - [ ] Compare offers
+  - [ ] Check private messaging access
+  - [ ] Track deal status
+  - [ ] Review fees, payments and ratings
+- [ ] Release
+  - [ ] Test the full journey
+  - [ ] Check mobile layout and keyboard access
+  - [ ] Review privacy and moderation
+  - [ ] Deploy and verify the release
