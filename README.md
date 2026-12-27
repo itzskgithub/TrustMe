@@ -32,7 +32,55 @@ Fill in each section when the team agrees on it.
 
 ## Technology stack
 
-<!-- Add agreed details here. -->
+## Technology Stack
+
+### 1. Frontend
+**Next.js (React):** Used to build the responsive user interface, application routing and reusable components.
+
+**TypeScript:** Provides static typing, better maintainability and early error detection.
+
+**Tailwind CSS & shadcn/ui:** Used for responsive styling and reusable UI components.
+
+**React Hook Form & Zod:** Handle form management and input validation.
+
+### 2. Backend
+**Node.js & Express.js:** Handle server-side logic, REST APIs, middleware and business operations.
+
+**TypeScript:** Maintains type safety and consistency across the application.
+
+**JWT** Manage user authentication, authorization and role-based permissions.
+
+**Socket.IO:** Enables real-time communication, messaging and notifications.
+
+### 3. Database
+**PostgreSQL:** Primary relational database for storing users, brokers, customers and application data.
+
+**Prisma ORM:** Simplifies database operations, schema management and migrations.
+
+**Redis:** Supports caching and rate limiting to improve application performance.
+
+### 4. Storage & Services
+**Cloudinary:** Handle image and document storage.
+
+**Resend:** Manages transactional emails and account notifications.
+
+**BullMQ:** Handles background jobs and asynchronous tasks.
+
+**Razorpay:** Provides payment gateway integration.
+
+### 5. Development Tools
+**Git & GitHub:** Version control, collaboration, issue tracking and pull requests.
+
+**Postman:** API development and testing.
+
+**Docker:** Provides consistent development environments through containerization.
+
+### 6. Deployment
+**Vercel:** Frontend deployment.
+
+**Render:** Backend deployment.
+
+**Managed PostgreSQL:** Database hosting and management.
 
 ## Architecture and diagrams
 
