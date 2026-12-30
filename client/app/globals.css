@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+:root { --blue: #185adb; --line: #dce3ef; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f8fc; color: #152744; font: 16px/1.5 system-ui, sans-serif; }
+.dashboard { display: grid; grid-template-columns: 230px minmax(0,1fr); min-height: 100dvh; }
+aside, header, .card { background: white; border: 1px solid var(--line); }
+aside { padding: 20px 14px; }
+.brand, header { display: flex; align-items: center; gap: 12px; }
+.brand { font-size: 23px; margin: 0 10px 34px; letter-spacing: -.8px; }
+.brand span, .avatar { display: grid; place-items: center; width: 36px; height: 36px; background: #172e55; color: white; border-radius: 50%; }
+.brand span { background: var(--blue); border-radius: 10px; }
+nav { display: grid; gap: 5px; }
+.button { padding: 11px 15px; border-radius: 9px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.primary { background: var(--blue); color: white; }
+.primary:hover { background: #1042ae; }
+.quiet { color: #364969; text-align: left; }
+.quiet:hover:enabled, .quiet[aria-current] { color: #124ec2; background: #e6efff; }
+.button:disabled { cursor: default; opacity: .55; }
+:focus-visible { outline: 3px solid #4284ff; outline-offset: 2px; }
+header { padding: 16px 4%; border-width: 0 0 1px; }
+input { flex: 1; min-width: 0; max-width: 580px; margin-right: auto; border: 1px solid var(--line); background: #f7f9fc; padding: 10px 14px; border-radius: 9px; }
+main { padding: 48px 4%; max-width: 1300px; margin: auto; }
+small { color: #536887; }
+h1 { font-size: clamp(26px, 4vw, 36px); font-weight: 720; margin: 4px 0 26px; letter-spacing: -1px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(220px,100%),1fr)); gap: 18px; }
+.card { display: grid; justify-items: start; gap: 16px; padding: 24px; border-radius: 16px; box-shadow: 0 4px 14px #18345606; }
+h2 { font-weight: 600; }
+.count { font-size: 42px; line-height: 1; color: var(--blue); margin-bottom: 12px; }
+li { padding: 10px 0; }
+@media (max-width: 760px) {
+  .dashboard { display: block; }
+  aside { padding: 14px 4% 6px; }
+  .brand { margin: 0 0 12px; }
+  nav { display: flex; overflow-x: auto; white-space: nowrap; padding: 6px; }
+  header { gap: 4px; }
+  main { padding-top: 26px; }
 }
