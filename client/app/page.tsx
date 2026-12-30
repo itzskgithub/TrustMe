@@ -33,7 +33,7 @@ export default function Dashboard() {
       <div className="workspace">
         <Nav query={query} onSearch={setQuery} />
         <main>
-          <small>Dashboard preview · Sample data</small>
+          <small>Dashboard</small>
           <h1 aria-live="polite">{term ? "Search results" : active}</h1>
           {term ? (
             <Card>
@@ -55,7 +55,7 @@ export default function Dashboard() {
           ) : (
             <Card>
               {detail ? <ul>{detail.rows.map(row => <li key={row}>{row}</li>)}</ul>
-                : <p>This section is planned for the implementation phase.</p>}
+                : <p>This section is planned for the implementation phase, it is still in progress.</p>}
               <Button variant="quiet" onClick={() => select("Overview")}>Back to overview</Button>
             </Card>
           )}
